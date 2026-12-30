@@ -1,0 +1,328 @@
+[
+  {
+    "id": "p1",
+    "duration": 6.88,
+    "bytes": 41917,
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "M-US",
+        "seconds": 1.57,
+        "length_scale": 1.02
+      },
+      {
+        "speaker": "W",
+        "voice": "F-GB",
+        "seconds": 2.87,
+        "length_scale": 0.96
+      },
+      {
+        "speaker": "M",
+        "voice": "M-US",
+        "seconds": 1.4,
+        "length_scale": 0.95
+      }
+    ]
+  },
+  {
+    "id": "p2",
+    "duration": 5.71,
+    "bytes": 34864,
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "M-GB",
+        "seconds": 2.4,
+        "length_scale": 1.04
+      },
+      {
+        "speaker": "W",
+        "voice": "F-GB2",
+        "seconds": 2.59,
+        "length_scale": 0.94
+      }
+    ]
+  },
+  {
+    "id": "p3",
+    "duration": 4.78,
+    "bytes": 29378,
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "F-GB",
+        "seconds": 2.03,
+        "length_scale": 0.98
+      },
+      {
+        "speaker": "M",
+        "voice": "M-US",
+        "seconds": 2.03,
+        "length_scale": 0.97
+      }
+    ]
+  },
+  {
+    "id": "p4",
+    "duration": 6.9,
+    "bytes": 42074,
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "M-GB2",
+        "seconds": 2.26,
+        "length_scale": 1.04
+      },
+      {
+        "speaker": "W",
+        "voice": "F-GB2",
+        "seconds": 3.91,
+        "length_scale": 1.09
+      }
+    ]
+  },
+  {
+    "id": "p5",
+    "duration": 4.02,
+    "bytes": 24676,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "M-US",
+        "seconds": 3.62,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "p6",
+    "duration": 7.9,
+    "bytes": 48030,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "F-GB2",
+        "seconds": 7.5,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "m1",
+    "duration": 6.25,
+    "bytes": 38156,
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "F-GB",
+        "seconds": 3.98,
+        "length_scale": 1.0
+      },
+      {
+        "speaker": "M",
+        "voice": "M-US",
+        "seconds": 1.54,
+        "length_scale": 0.92
+      }
+    ]
+  },
+  {
+    "id": "m2",
+    "duration": 6.96,
+    "bytes": 42387,
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "M-GB",
+        "seconds": 1.53,
+        "length_scale": 0.99
+      },
+      {
+        "speaker": "W",
+        "voice": "F-GB2",
+        "seconds": 4.7,
+        "length_scale": 0.96
+      }
+    ]
+  },
+  {
+    "id": "m3",
+    "duration": 6.16,
+    "bytes": 37529,
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "M-US",
+        "seconds": 1.04,
+        "length_scale": 1.02
+      },
+      {
+        "speaker": "W",
+        "voice": "F-GB",
+        "seconds": 4.39,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "m4",
+    "duration": 7.44,
+    "bytes": 45209,
+    "turns": [
+      {
+        "speaker": "M",
+        "voice": "M-GB2",
+        "seconds": 4.21,
+        "length_scale": 1.08
+      },
+      {
+        "speaker": "W",
+        "voice": "F-GB2",
+        "seconds": 2.51,
+        "length_scale": 0.95
+      }
+    ]
+  },
+  {
+    "id": "m5",
+    "duration": 4.86,
+    "bytes": 29692,
+    "turns": [
+      {
+        "speaker": "W",
+        "voice": "F-GB",
+        "seconds": 4.46,
+        "length_scale": 1.02
+      }
+    ]
+  },
+  {
+    "id": "long1",
+    "duration": 30.43,
+    "bytes": 183135,
+    "turns": [
+      {
+        "speaker": "Host",
+        "voice": "M-US",
+        "seconds": 3.67,
+        "length_scale": 0.98
+      },
+      {
+        "speaker": "Maya",
+        "voice": "F-GB",
+        "seconds": 26.04,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "long2",
+    "duration": 28.55,
+    "bytes": 171850,
+    "turns": [
+      {
+        "speaker": "Interviewer",
+        "voice": "F-GB2",
+        "seconds": 2.69,
+        "length_scale": 1.02
+      },
+      {
+        "speaker": "Daniel",
+        "voice": "M-GB",
+        "seconds": 25.14,
+        "length_scale": 1.05
+      }
+    ]
+  },
+  {
+    "id": "m16",
+    "duration": 9.03,
+    "bytes": 54769,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "F-GB",
+        "seconds": 8.63,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "m17",
+    "duration": 7.64,
+    "bytes": 46462,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "M-US",
+        "seconds": 7.24,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "m18",
+    "duration": 7.15,
+    "bytes": 43485,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "M-GB2",
+        "seconds": 6.75,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "m19",
+    "duration": 7.69,
+    "bytes": 46776,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "F-GB2",
+        "seconds": 7.29,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "m20",
+    "duration": 9.41,
+    "bytes": 57120,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "M-GB",
+        "seconds": 9.01,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "note",
+    "duration": 18.45,
+    "bytes": 111351,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "F-GB",
+        "seconds": 18.05,
+        "length_scale": 1.04
+      }
+    ]
+  },
+  {
+    "id": "summary",
+    "duration": 17.94,
+    "bytes": 108216,
+    "turns": [
+      {
+        "speaker": "N",
+        "voice": "M-US",
+        "seconds": 17.54,
+        "length_scale": 1.04
+      }
+    ]
+  }
+]

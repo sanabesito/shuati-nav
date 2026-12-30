@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-12-30",
+    "phrase": {
+      "scene": "校园互助",
+      "expression": "Let me know if you need a hand.",
+      "meaning": "如果需要搭把手，跟我说一声。",
+      "example": "A: I'm trying to finish the lab report. B: Let me know if you need a hand.",
+      "note": "a hand 在这里是帮助，不是字面上的手。"
+    },
+    "quiz": {
+      "prompt": "You have just explained a complicated diagram to a classmate. Which reply naturally checks whether the explanation was clear?",
+      "options": [
+        "Does that make sense?",
+        "Do you make sense?",
+        "Is that making a sense?",
+        "Does that make a sense?"
+      ],
+      "answer": 0,
+      "explanation": "Does that make sense? 是礼貌询问「这样说清楚了吗？」make sense 不加冠词。"
+    },
+    "category": "日常口语",
+    "audioUrl": "./audio/daily-2026-12-30.mp3"
+  }
+]

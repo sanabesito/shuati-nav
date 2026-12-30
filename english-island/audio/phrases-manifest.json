@@ -1,0 +1,182 @@
+[
+  {
+    "id": "phrase-0",
+    "seconds": 1.81,
+    "bytes": 11511
+  },
+  {
+    "id": "dialog-0",
+    "seconds": 5.87,
+    "bytes": 35805
+  },
+  {
+    "id": "phrase-1",
+    "seconds": 2.06,
+    "bytes": 12921
+  },
+  {
+    "id": "dialog-1",
+    "seconds": 3.51,
+    "bytes": 21698
+  },
+  {
+    "id": "phrase-2",
+    "seconds": 1.63,
+    "bytes": 10414
+  },
+  {
+    "id": "dialog-2",
+    "seconds": 4.02,
+    "bytes": 24676
+  },
+  {
+    "id": "phrase-3",
+    "seconds": 2.42,
+    "bytes": 15116
+  },
+  {
+    "id": "dialog-3",
+    "seconds": 6.28,
+    "bytes": 38312
+  },
+  {
+    "id": "phrase-4",
+    "seconds": 1.85,
+    "bytes": 11667
+  },
+  {
+    "id": "dialog-4",
+    "seconds": 3.18,
+    "bytes": 19661
+  },
+  {
+    "id": "phrase-5",
+    "seconds": 1.73,
+    "bytes": 11040
+  },
+  {
+    "id": "dialog-5",
+    "seconds": 3.88,
+    "bytes": 23893
+  },
+  {
+    "id": "phrase-6",
+    "seconds": 2.03,
+    "bytes": 12765
+  },
+  {
+    "id": "dialog-6",
+    "seconds": 3.67,
+    "bytes": 22639
+  },
+  {
+    "id": "phrase-7",
+    "seconds": 1.48,
+    "bytes": 9473
+  },
+  {
+    "id": "dialog-7",
+    "seconds": 3.87,
+    "bytes": 23893
+  },
+  {
+    "id": "phrase-8",
+    "seconds": 1.91,
+    "bytes": 11981
+  },
+  {
+    "id": "dialog-8",
+    "seconds": 4.93,
+    "bytes": 30162
+  },
+  {
+    "id": "phrase-9",
+    "seconds": 1.42,
+    "bytes": 9160
+  },
+  {
+    "id": "dialog-9",
+    "seconds": 3.02,
+    "bytes": 18720
+  },
+  {
+    "id": "phrase-10",
+    "seconds": 2.18,
+    "bytes": 13705
+  },
+  {
+    "id": "dialog-10",
+    "seconds": 4.09,
+    "bytes": 25147
+  },
+  {
+    "id": "phrase-11",
+    "seconds": 2.42,
+    "bytes": 15116
+  },
+  {
+    "id": "dialog-11",
+    "seconds": 4.42,
+    "bytes": 27184
+  },
+  {
+    "id": "phrase-12",
+    "seconds": 2.38,
+    "bytes": 14959
+  },
+  {
+    "id": "dialog-12",
+    "seconds": 3.62,
+    "bytes": 22325
+  },
+  {
+    "id": "phrase-13",
+    "seconds": 2.31,
+    "bytes": 14489
+  },
+  {
+    "id": "dialog-13",
+    "seconds": 7.15,
+    "bytes": 43485
+  },
+  {
+    "id": "phrase-14",
+    "seconds": 2.03,
+    "bytes": 12765
+  },
+  {
+    "id": "dialog-14",
+    "seconds": 4.16,
+    "bytes": 25617
+  },
+  {
+    "id": "phrase-15",
+    "seconds": 1.57,
+    "bytes": 10100
+  },
+  {
+    "id": "dialog-15",
+    "seconds": 4.5,
+    "bytes": 27654
+  },
+  {
+    "id": "phrase-16",
+    "seconds": 2.21,
+    "bytes": 13862
+  },
+  {
+    "id": "dialog-16",
+    "seconds": 4.17,
+    "bytes": 25617
+  },
+  {
+    "id": "phrase-17",
+    "seconds": 2.0,
+    "bytes": 12608
+  },
+  {
+    "id": "dialog-17",
+    "seconds": 3.26,
+    "bytes": 20131
+  }
+]
