@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-31",
+    "category": "工程英语",
+    "term": {
+      "domain": "焊接与电子封装",
+      "word": "wetting",
+      "meaning": "润湿：液态焊料在被连接材料表面铺展的现象。",
+      "example": "Good wetting allows molten solder to spread over the copper pad.",
+      "note": "对比 wetting（润湿）、non-wetting（不润湿）、contact angle（接触角）。先想象一滴水在玻璃上铺开：接触角较小，通常意味着更好的润湿。注意：润湿良好不等于焊点必然可靠。"
+    },
+    "quiz": {
+      "prompt": "The molten solder spreads smoothly over the copper pad. What does this indicate?",
+      "options": [
+        "Good wetting",
+        "High porosity",
+        "A cold joint",
+        "Excessive oxidation"
+      ],
+      "answer": 0,
+      "explanation": "焊料铺展顺畅直接体现良好的润湿；不足以单独推断焊点的整体可靠性。"
+    },
+    "audioUrl": "./audio/daily-2026-12-31.mp3"
+  },
+  {
     "date": "2026-12-30",
     "phrase": {
       "scene": "校园互助",
