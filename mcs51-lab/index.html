@@ -88,7 +88,7 @@ case 'ADD':case 'ADDC':case 'SUBB':if(a!=='A')throw Error('算术目的必须A')
 case 'INC':case 'DEC':if(a==='DPTR'&&ins.op==='DEC')throw Error('DEC DPTR非法');mwrite(m,a,mread(m,a)+(ins.op==='INC'?1:-1));break;
 case 'MUL':if(a!=='AB')throw Error('应为MUL AB');r=m.A*m.B;m.A=r&255;m.B=r>>8;m.CY=0;m.OV=+(m.B!==0);break;
 case 'DIV':if(a!=='AB')throw Error('应为DIV AB');if(!m.B)throw Error('除零，OV=1且A/B结果不定，停止实验');r=m.A%m.B;m.A=Math.floor(m.A/m.B);m.B=r;m.CY=0;m.OV=0;break;
-case 'ANL':case 'ORL':case 'XRL':r=mread(m,a);mwrite(m,a,ins.op==='ANL'?r&mread(m,b):ins.op==='ORL'?r|mread(m,b):r^mread(m,b));break;
+case 'ANL':case 'ORL':case 'XRL':if (/^(?:P[0-3]|ACC|A)\.[0-7]$/.test(a)) throw Error(ins.op+' 不支持将单个位作为目的操作数；ANL/ORL 的位操作以 C 为目的');r=mread(m,a);mwrite(m,a,ins.op==='ANL'?r&mread(m,b):ins.op==='ORL'?r|mread(m,b):r^mread(m,b));break;
 case 'CLR':mwrite(m,a,0);break;case 'SETB':mwrite(m,a,1);break;case 'CPL':mwrite(m,a,a==='A'?trunc(~m.A):1-mread(m,a));break;
 case 'RL':case 'RR':case 'RLC':case 'RRC':if(a!=='A')throw Error('只能操作A');r=m.A;if(ins.op==='RL')m.A=trunc((r<<1)|(r>>7));if(ins.op==='RR')m.A=(r>>1)|((r&1)<<7);if(ins.op==='RLC'){m.A=trunc((r<<1)|m.CY);m.CY=r>>7}if(ins.op==='RRC'){m.A=(r>>1)|(m.CY<<7);m.CY=r&1}break;
 case 'SWAP':m.A=trunc((m.A<<4)|(m.A>>4));break;case 'XCH':r=m.A;m.A=mread(m,b);mwrite(m,b,r);break;
