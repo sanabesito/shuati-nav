@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-01",
+    "category": "竞赛技巧",
+    "tip": {
+      "title": "阅读推断题：只走一步",
+      "explanation": "先圈出原文证据，再判断选项是否只比证据多走了一步。警惕把 may 变成 must，把部分样本扩展到所有人，或把相关性说成因果。",
+      "example": "The library added evening study rooms, and more students visited after 6 p.m. 这能支持晚间访问量增加，但不能证明所有学生成绩提高。"
+    },
+    "quiz": {
+      "prompt": "After the library added evening study rooms, more students visited after 6 p.m. Which inference is best supported?",
+      "options": [
+        "All students improved their grades.",
+        "Evening library use increased.",
+        "The study rooms were always full.",
+        "Students no longer studied at home."
+      ],
+      "answer": 1,
+      "explanation": "原文直接支持晚间使用人数增加，却没有成绩、满座或在家学习情况的证据。"
+    }
+  },
+  {
     "date": "2026-12-31",
     "category": "工程英语",
     "term": {

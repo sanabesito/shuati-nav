@@ -1,5 +1,41 @@
 [
   {
+    "id": "nasa-cloud-20261231",
+    "date": "2026-12-31",
+    "source": "NASA Earth Observatory",
+    "title": "Counting Down to 2027: One",
+    "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
+    "topic": "气象·科学推理",
+    "level": "B1–B2",
+    "minutes": 6,
+    "summary": "新年前夕 NASA 重刊一张2024年拍摄的新西兰南岛卫星图：奇特的云形似数字1。跟着文章读懂气流遇山形成波动、云团看似静止却可能伴随强风的原因，练习因果关系。",
+    "reading": "Locate the paragraph explaining cloud formation. Sketch a mountain and an air wave; label each point where air rises and cools or falls and warms. Then explain why the cloud's steady appearance does not imply calm air.",
+    "words": [
+      [
+        "lenticular cloud",
+        "透镜云／荚状云"
+      ],
+      [
+        "prevailing wind",
+        "盛行风"
+      ],
+      [
+        "water vapor",
+        "水汽"
+      ],
+      [
+        "condense",
+        "凝结"
+      ],
+      [
+        "turbulence",
+        "湍流"
+      ]
+    ],
+    "question": "Why can the cloud stay in roughly the same location even during powerful winds?",
+    "answer": "Air keeps moving over the terrain, but the atmospheric wave maintains a region where rising air cools and clouds form."
+  },
+  {
     "id": "keio-polymer-20261224",
     "date": "2026-12-24",
     "source": "Keio University",
