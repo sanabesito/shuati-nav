@@ -1,5 +1,41 @@
 [
   {
+    "id": "mit-electrolyzer-20261222",
+    "date": "2026-12-22",
+    "source": "MIT News",
+    "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+    "url": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+    "topic": "工程·材料退化与建模",
+    "level": "B2–C1",
+    "minutes": 8,
+    "summary": "研究团队把运行成本和材料退化同时纳入制氢电解槽的控制策略。通过实验与预测模型评价不同运行计划，在200小时试验中，新策略的平均电压增幅比仅考虑电价的策略低约60%，估计产氢量相近。练习找出论文的对照方法、指标与适用条件。",
+    "reading": "Identify the baseline, the measured quantity, and the duration of the experiment. Write one result sentence with a relative change and one sentence describing what the experiment does not establish.",
+    "words": [
+      [
+        "electrolyzer",
+        "电解槽"
+      ],
+      [
+        "degradation",
+        "退化"
+      ],
+      [
+        "steady-state",
+        "稳态的"
+      ],
+      [
+        "operating trajectory",
+        "运行轨迹"
+      ],
+      [
+        "reinforcement learning",
+        "强化学习"
+      ]
+    ],
+    "question": "What comparable outcome accompanied the smaller rise in cell voltage?",
+    "answer": "The estimated amount of hydrogen produced remained comparable to that of the cost-only strategy."
+  },
+  {
     "id": "nasa-cloud-20261231",
     "date": "2026-12-31",
     "source": "NASA Earth Observatory",

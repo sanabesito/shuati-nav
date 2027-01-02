@@ -1,5 +1,25 @@
 [
   {
+    "date": "2027-01-02",
+    "category": "阅读写作",
+    "tip": {
+      "title": "论文结果别只写 better：交代指标与基线",
+      "explanation": "写实验或数学建模结果时，用 Compared with + 对照方法, + 指标 + 变化幅度 + 条件。区分 reduced by 20%（减少了20%）和 reduced to 20%（减少到20%）。不要把一个指标的改进直接说成整个系统都更优。",
+      "example": "Compared with the baseline model, the new method reduced the mean absolute error by 20% on the test set. 对比基准模型，新方法在测试集上的平均绝对误差减少20%。"
+    },
+    "quiz": {
+      "prompt": "The baseline error is 10 mm and the new model's error is 8 mm. Which sentence is accurate?",
+      "options": [
+        "The error was reduced to 20%.",
+        "The error was reduced by 80%.",
+        "The error was reduced by 20%.",
+        "The error increased by 20%."
+      ],
+      "answer": 2,
+      "explanation": "减少量为 10−8=2 mm，相对基线的降幅为2/10=20%；剩余误差是原来的80%。"
+    }
+  },
+  {
     "date": "2027-01-01",
     "category": "竞赛技巧",
     "tip": {
